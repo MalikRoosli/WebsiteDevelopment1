@@ -1,0 +1,167 @@
+p {
+    text-align: center;
+}
+
+.dbg {
+    color: #291f1e;
+    background-color: #a3333d;
+    opacity: 0.85;
+}
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+}
+
+a:hover {
+    background-color: #f64740;
+    opacity: 0.5;
+}
+
+a:link {
+    color: blue;
+}
+
+nav {
+    background-color: #477998;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 3px solid #291f1e;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+nav ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li a {
+    display: block;
+    padding: 20px;
+    background-color: #a3333d;
+    color: #c4d6b0;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #f64740;
+    color: #291f1e;
+}
+
+nav ul li a:active {
+    background-color: #c4d6b0;
+    color: #291f1e;
+}
+
+ol {
+    color: #291f1e;
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+table,
+th,
+td {
+    border: solid black 2px
+}
+
+thead {
+    background-color: #477998;
+}
+
+tbody tr:nth-of-type(odd) {
+    color: #291f1e;
+    background-color: #c4d6b0;
+}
+
+tbody tr:nth-of-type(even) {
+    color: #c4d6b0;
+    background-color: #291f1e;
+}
+
+.container {
+    display: flex;
+    column-gap: 25px;
+}
+
+h1 span {
+    background-color: #c4d6b0;
+    color: #291f1e;
+    text-align: center;
+    text-decoration: underline;
+    padding: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+p span {
+    background-color: #a3333d;
+    opacity: 0.85;
+    text-align: center;
+}
+
+#about {
+    background-image: url('../images/Tramore.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+#hobbies {
+    background-image: url('../images/TwinPeaks.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+#interests {
+    background-image: url('../images/Brucebg.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+footer {
+    text-align: center;
+    background-color: #477998;
+    color: #291f1e;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+article {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+article h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+figure {
+    text-align: center;
+}
+
+h2 {
+    font-family: Verdana, sans-serif;
+    color: #291f1e;
+}
